@@ -249,6 +249,10 @@
    [
     "2026-11-28",
     26.98
+   ],
+   [
+    "2026-12-07",
+    29.99
    ]
   ],
   "categoria": "casa"
@@ -993,6 +997,10 @@
    [
     "2026-11-28",
     109.16
+   ],
+   [
+    "2026-12-07",
+    109.16
    ]
   ],
   "categoria": "casa"
@@ -1411,6 +1419,10 @@
    [
     "2026-11-28",
     224.88
+   ],
+   [
+    "2026-12-07",
+    166.56
    ]
   ],
   "categoria": "casa"
@@ -1559,6 +1571,10 @@
    [
     "2026-11-25",
     179.9
+   ],
+   [
+    "2026-12-07",
+    163.92
    ]
   ],
   "categoria": "casa"
@@ -1977,6 +1993,10 @@
    [
     "2026-11-27",
     169.24
+   ],
+   [
+    "2026-12-07",
+    169.99
    ]
   ],
   "categoria": "casa"
@@ -2205,6 +2225,10 @@
    [
     "2026-11-27",
     1760.0
+   ],
+   [
+    "2026-12-07",
+    1759.0
    ]
   ],
   "categoria": "casa"
@@ -2513,6 +2537,10 @@
    [
     "2026-11-28",
     24.24
+   ],
+   [
+    "2026-12-07",
+    28.5
    ]
   ],
   "categoria": "casa"
@@ -2717,6 +2745,10 @@
    [
     "2026-11-26",
     185.99
+   ],
+   [
+    "2026-12-07",
+    173.07
    ]
   ],
   "categoria": "casa"
@@ -3009,6 +3041,10 @@
    [
     "2026-11-28",
     28.9
+   ],
+   [
+    "2026-12-07",
+    31.89
    ]
   ],
   "categoria": "casa"
@@ -3145,6 +3181,10 @@
    [
     "2026-11-26",
     69.89
+   ],
+   [
+    "2026-12-07",
+    68.72
    ]
   ],
   "categoria": "casa"
@@ -3365,6 +3405,10 @@
    [
     "2026-11-28",
     294.31
+   ],
+   [
+    "2026-12-07",
+    293.16
    ]
   ],
   "categoria": "casa"
@@ -3629,6 +3673,10 @@
    [
     "2026-11-26",
     544.9
+   ],
+   [
+    "2026-12-07",
+    458.91
    ]
   ],
   "categoria": "casa"
@@ -4045,6 +4093,10 @@
    [
     "2026-11-25",
     1631.0
+   ],
+   [
+    "2026-12-07",
+    1545.0
    ]
   ],
   "categoria": "casa"
@@ -4201,6 +4253,10 @@
    [
     "2026-11-12",
     324.9
+   ],
+   [
+    "2026-12-07",
+    300.21
    ]
   ],
   "categoria": "casa"
@@ -4609,6 +4665,10 @@
    [
     "2026-11-10",
     299.0
+   ],
+   [
+    "2026-12-07",
+    268.56
    ]
   ],
   "categoria": "casa"
@@ -9865,6 +9925,10 @@
    [
     "2026-11-26",
     71.05
+   ],
+   [
+    "2026-12-07",
+    74.79
    ]
   ],
   "categoria": "casa"
@@ -10707,6 +10771,10 @@
    [
     "2026-11-28",
     192.6
+   ],
+   [
+    "2026-12-07",
+    211.46
    ]
   ],
   "categoria": "casa"
@@ -10815,6 +10883,10 @@
    [
     "2026-11-26",
     220.8
+   ],
+   [
+    "2026-12-07",
+    259.9
    ]
   ],
   "categoria": "casa"
@@ -10873,6 +10945,10 @@
    [
     "2026-11-25",
     187.0
+   ],
+   [
+    "2026-12-07",
+    184.5
    ]
   ],
   "categoria": "casa"
@@ -10971,6 +11047,10 @@
    [
     "2026-11-28",
     26.99
+   ],
+   [
+    "2026-12-07",
+    33.89
    ]
   ],
   "categoria": "casa"
@@ -11057,6 +11137,10 @@
    [
     "2026-11-27",
     527.75
+   ],
+   [
+    "2026-12-07",
+    620.9
    ]
   ],
   "categoria": "casa"
@@ -11597,6 +11681,10 @@
    [
     "2026-11-28",
     49.9
+   ],
+   [
+    "2026-12-07",
+    54.52
    ]
   ],
   "categoria": "casa"
@@ -11964,6 +12052,10 @@
    ],
    [
     "2026-11-11",
+    99.9
+   ],
+   [
+    "2026-12-07",
     99.9
    ]
   ],
@@ -12813,6 +12905,10 @@
    [
     "2026-11-03",
     69.9
+   ],
+   [
+    "2026-12-07",
+    68.99
    ]
   ],
   "categoria": "fitness"
@@ -13077,6 +13173,10 @@
    [
     "2026-11-26",
     649.9
+   ],
+   [
+    "2026-12-07",
+    564.79
    ]
   ],
   "categoria": "casa"
@@ -13753,6 +13853,10 @@
    [
     "2026-11-11",
     29.9
+   ],
+   [
+    "2026-12-07",
+    29.9
    ]
   ],
   "categoria": "fitness"
@@ -13766,5 +13870,165 @@
    ]
   ],
   "categoria": "casa"
+ },
+ "sapatilha aquática tenis hibrido pescaria cachoeira neoprene": {
+  "nome": "Sapatilha Aquática Tenis Hibrido Pescaria Cachoeira Neoprene",
+  "precos": [
+   [
+    "2026-12-07",
+    38.69
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "sapatilha náutica cachoeira seca rápido confortável": {
+  "nome": "Sapatilha Náutica Cachoeira Seca Rápido Confortável",
+  "precos": [
+   [
+    "2026-12-07",
+    38.99
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "raquete de ping pong profissional com raqueteira e 3 bolinhas de 40mm": {
+  "nome": "Raquete de Ping Pong Profissional com Raqueteira e 3 Bolinhas de 40mm",
+  "precos": [
+   [
+    "2026-12-07",
+    39.9
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "spank protetor bucal profissional moldável com estojo cor jiu-jitsu - boxe - muaythai - jiu-jitsu - mma - kickboxing - futebol - basquete - esporte de contato": {
+  "nome": "Spank Protetor Bucal Profissional Moldável Com Estojo Cor JIU-JITSU - Boxe - Muaythai - Jiu-jitsu - Mma - Kickboxing - Futebol - Basquete - Esporte De Contato",
+  "precos": [
+   [
+    "2026-12-07",
+    34.39
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "bone oakley tincan cap amber yellow tamanho s/m liso": {
+  "nome": "Bone Oakley Tincan Cap Amber Yellow Tamanho S/m Liso",
+  "precos": [
+   [
+    "2026-12-07",
+    160.0
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "kit 2 pares tn max plus solado leve macio bolha corrida top": {
+  "nome": "Kit 2 Pares Tn Max Plus Solado Leve Macio Bolha Corrida Top",
+  "precos": [
+   [
+    "2026-12-07",
+    240.0
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "tênis esportivo tribase reps under armour turquese liso": {
+  "nome": "Tênis Esportivo Tribase Reps Under Armour Turquese Liso",
+  "precos": [
+   [
+    "2026-12-07",
+    291.46
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "chuteira adulto society umbro pro 5 antiderrapante original": {
+  "nome": "Chuteira Adulto Society Umbro Pro 5 Antiderrapante Original",
+  "precos": [
+   [
+    "2026-12-07",
+    89.89
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "kit 3 camiseta térmica premium segunda pele proteção uv dry": {
+  "nome": "Kit 3 Camiseta Térmica Premium Segunda Pele Proteção Uv Dry",
+  "precos": [
+   [
+    "2026-12-07",
+    49.99
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "camisa flamengo 81 masculina estilo futebol americano": {
+  "nome": "Camisa Flamengo 81 Masculina Estilo Futebol Americano",
+  "precos": [
+   [
+    "2026-12-07",
+    289.59
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "tênis rainha vl 2500 confortável capoeira futsal academia": {
+  "nome": "Tênis Rainha Vl 2500 Confortável Capoeira Futsal Academia",
+  "precos": [
+   [
+    "2026-12-07",
+    78.73
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "copo térmico gigante 1,2l inox com tampa e inox canudo": {
+  "nome": "Copo Térmico Gigante 1,2l Inox Com Tampa E Inox Canudo",
+  "precos": [
+   [
+    "2026-12-07",
+    45.07
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "mochila térmica cooler grande impermeável para cervejas e bebidas camping praia viagem cor azul": {
+  "nome": "Mochila Térmica Cooler Grande Impermeável Para Cervejas E Bebidas Camping Praia Viagem Cor Azul",
+  "precos": [
+   [
+    "2026-12-07",
+    42.29
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "2 potes vitamina b12 metilcobalamina - 60 cápsulas nutrify": {
+  "nome": "2 Potes Vitamina B12 Metilcobalamina - 60 Cápsulas Nutrify",
+  "precos": [
+   [
+    "2026-12-07",
+    56.29
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "creatina monohidratada max titanium sem sabor 100g": {
+  "nome": "Creatina Monohidratada Max Titanium Sem Sabor 100g",
+  "precos": [
+   [
+    "2026-12-07",
+    21.5
+   ]
+  ],
+  "categoria": "fitness"
+ },
+ "proteína growth supplements basic whey em pó sabor chocolate x 1kg": {
+  "nome": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
+  "precos": [
+   [
+    "2026-12-07",
+    74.9
+   ]
+  ],
+  "categoria": "fitness"
  }
 }
